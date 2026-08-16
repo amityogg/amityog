@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Generated/personal image assets - not committed
+assets/flower_sheet.*
+assets/flowers/
+assets/palette.json
+assets/demo_flower_sheet.png
+assets/demo_flowers/
+assets/demo_palette.json
